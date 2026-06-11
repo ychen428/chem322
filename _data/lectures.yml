@@ -1,0 +1,374 @@
+- date: 0
+  qsr: 1
+  title: Syllabus Day
+  slides: /chem322/assets/pdf/lecture_00.pdf
+
+- date: 1
+  qsr: 1
+  title: Calculus Review
+  slides: /chem322/assets/pdf/lecture_01.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_01.pdf
+  activity_key: /chem322/assets/pdf/activity_01_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_01.pdf
+  qsr_key: /chem322/assets/pdf/qsr_01_key.pdf
+
+- date: 2
+  qsr: 1
+  title: Quantum Mechanics Review
+  slides: /chem322/assets/pdf/lecture_02.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_02.pdf
+  activity_key: /chem322/assets/pdf/activity_02_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_01.pdf
+  qsr_key: /chem322/assets/pdf/qsr_01_key.pdf
+
+- date: 3
+  qsr: 2
+  title: Partition Functions, Boltzmann Factor
+  slides: /chem322/assets/pdf/lecture_03.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_03.pdf
+  activity_key: /chem322/assets/pdf/activity_03_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_02.pdf
+  qsr_key: /chem322/assets/pdf/qsr_02_key.pdf
+
+- date: 4
+  qsr: 2
+  title: Thermodynamic Properties
+  slides: /chem322/assets/pdf/lecture_04.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_04.pdf
+  activity_key: /chem322/assets/pdf/activity_04_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_02.pdf
+  qsr_key: /chem322/assets/pdf/qsr_02_key.pdf
+
+- date: 5
+  qsr: 2
+  title: Thermodynamic Properties, but harder
+  slides: /chem322/assets/pdf/lecture_05.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_05.pdf
+  activity_key: /chem322/assets/pdf/activity_05_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_02.pdf
+  qsr_key: /chem322/assets/pdf/qsr_02_key.pdf
+
+- date: 6
+  qsr: 3
+  title: Molecular Partition Function
+  slides: /chem322/assets/pdf/lecture_06.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_06.pdf
+  activity_key: /chem322/assets/pdf/activity_06_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_03.pdf
+  qsr_key: /chem322/assets/pdf/qsr_03_key.pdf
+
+- date: 7
+  qsr: 3
+  title: Monoatomic Partition Functions
+  slides: /chem322/assets/pdf/lecture_07.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_07.pdf
+  activity_key: /chem322/assets/pdf/activity_07_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_03.pdf
+  qsr_key: /chem322/assets/pdf/qsr_03_key.pdf
+
+- date: 8
+  qsr: 3
+  title: Diatomic Partition Functions
+  slides: /chem322/assets/pdf/lecture_08.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_08.pdf
+  activity_key: /chem322/assets/pdf/activity_08_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_03.pdf
+  qsr_key: /chem322/assets/pdf/qsr_03_key.pdf
+
+- date: 9
+  qsr: 4
+  title: Equipartition Theorem
+  slides: /chem322/assets/pdf/lecture_09.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_09.pdf
+  activity_key: /chem322/assets/pdf/activity_09_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_04.pdf
+  qsr_key: /chem322/assets/pdf/qsr_04_key.pdf
+
+- date: 10
+  qsr: 4
+  title: Real Gases
+  slides: /chem322/assets/pdf/lecture_10.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_10.pdf
+  activity_key: /chem322/assets/pdf/activity_10_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_04.pdf
+  qsr_key: /chem322/assets/pdf/qsr_04_key.pdf
+
+- date: 11
+  qsr: 4
+  title: Law of Corresponding States
+  slides: /chem322/assets/pdf/lecture_11.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_11.pdf
+  activity_key: /chem322/assets/pdf/activity_11_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_04.pdf
+  qsr_key: /chem322/assets/pdf/qsr_04_key.pdf
+
+- date: 12
+  qsr: 5
+  title: Thermodynamics Recap
+  slides: /chem322/assets/pdf/lecture_12.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_12.pdf
+  activity_key: /chem322/assets/pdf/activity_12_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_05.pdf
+  qsr_key: /chem322/assets/pdf/qsr_05_key.pdf
+
+- date: 13
+  qsr: 5
+  title: Laws of Thermodynamics
+  slides: /chem322/assets/pdf/lecture_13.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_13.pdf
+  activity_key: /chem322/assets/pdf/activity_13_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_05.pdf
+  qsr_key: /chem322/assets/pdf/qsr_05_key.pdf
+
+- date: 14
+  qsr: 5
+  title: Enthalpy
+  slides: /chem322/assets/pdf/lecture_14.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_14.pdf
+  activity_key: /chem322/assets/pdf/activity_14_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_05.pdf
+  qsr_key: /chem322/assets/pdf/qsr_05_key.pdf
+
+- date: 15
+  qsr: 6
+  title: Enthalpy Reactions
+  slides: /chem322/assets/pdf/lecture_15.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_15.pdf
+  activity_key: /chem322/assets/pdf/activity_15_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_06.pdf
+  qsr_key: /chem322/assets/pdf/qsr_06_key.pdf
+
+- date: 16
+  qsr: 6
+  title: Entropy Concepts
+  slides: /chem322/assets/pdf/lecture_16.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_16.pdf
+  activity_key: /chem322/assets/pdf/activity_16_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_06.pdf
+  qsr_key: /chem322/assets/pdf/qsr_06_key.pdf
+
+- date: 17
+  qsr: 6
+  title: Entropy Calculations
+  slides: /chem322/assets/pdf/lecture_17.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_17.pdf
+  activity_key: /chem322/assets/pdf/activity_17_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_06.pdf
+  qsr_key: /chem322/assets/pdf/qsr_06_key.pdf
+
+- date: 18
+  qsr: 7
+  title: Statistical Entropy
+  slides: /chem322/assets/pdf/lecture_18.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_18.pdf
+  activity_key: /chem322/assets/pdf/activity_18_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_07.pdf
+  qsr_key: /chem322/assets/pdf/qsr_07_key.pdf
+
+- date: 19
+  qsr: 7
+  title: Gibbs Free Energy
+  slides: /chem322/assets/pdf/lecture_19.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_19.pdf
+  activity_key: /chem322/assets/pdf/activity_19_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_07.pdf
+  qsr_key: /chem322/assets/pdf/qsr_07_key.pdf
+
+- date: 20
+  qsr: 7
+  title: Maxwell Relations
+  slides: /chem322/assets/pdf/lecture_20.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_20.pdf
+  activity_key: /chem322/assets/pdf/activity_20_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_07.pdf
+  qsr_key: /chem322/assets/pdf/qsr_07_key.pdf
+
+- date: 21
+  qsr: 8
+  title: Natural Variables
+  slides: /chem322/assets/pdf/lecture_21.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_21.pdf
+  activity_key: /chem322/assets/pdf/activity_21_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_08.pdf
+  qsr_key: /chem322/assets/pdf/qsr_08_key.pdf
+
+- date: 22
+  qsr: 8
+  title: Harder Maxwell Relations
+  slides: /chem322/assets/pdf/lecture_22.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_22.pdf
+  activity_key: /chem322/assets/pdf/activity_22_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_08.pdf
+  qsr_key: /chem322/assets/pdf/qsr_08_key.pdf
+
+- date: 23
+  qsr: 8
+  title: Equilibrium
+  slides: /chem322/assets/pdf/lecture_23.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_23.pdf
+  activity_key: /chem322/assets/pdf/activity_23_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_08.pdf
+  qsr_key: /chem322/assets/pdf/qsr_08_key.pdf
+
+- date: 24
+  qsr: 9
+  title: Van Hoff, K, Q
+  slides: /chem322/assets/pdf/lecture_24.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_24.pdf
+  activity_key: /chem322/assets/pdf/activity_24_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_09.pdf
+  qsr_key: /chem322/assets/pdf/qsr_09_key.pdf
+
+- date: 25
+  qsr: 9
+  title: ICE, Le Chatelier Principle
+  slides: /chem322/assets/pdf/lecture_25.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_25.pdf
+  activity_key: /chem322/assets/pdf/activity_25_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_09.pdf
+  qsr_key: /chem322/assets/pdf/qsr_09_key.pdf
+
+- date: 26
+  qsr: 9
+  title: Solutions
+  slides: /chem322/assets/pdf/lecture_26.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_26.pdf
+  activity_key: /chem322/assets/pdf/activity_26_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_09.pdf
+  qsr_key: /chem322/assets/pdf/qsr_09_key.pdf
+
+- date: 27
+  qsr: 10
+  title: More Solutions
+  slides: /chem322/assets/pdf/lecture_27.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_27.pdf
+  activity_key: /chem322/assets/pdf/activity_27_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_10.pdf
+  qsr_key: /chem322/assets/pdf/qsr_10_key.pdf
+
+- date: 28
+  qsr: 10
+  title: Vapor Pressure, Colligative Properties
+  slides: /chem322/assets/pdf/lecture_28.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_28.pdf
+  activity_key: /chem322/assets/pdf/activity_28_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_10.pdf
+  qsr_key: /chem322/assets/pdf/qsr_10_key.pdf
+
+- date: 29
+  qsr: 10
+  title: More Colligative Properties
+  slides: /chem322/assets/pdf/lecture_29.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_29.pdf
+  activity_key: /chem322/assets/pdf/activity_29_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_10.pdf
+  qsr_key: /chem322/assets/pdf/qsr_10_key.pdf
+
+- date: 30
+  qsr: 11
+  title: G vs T, Liquid-Liquid Mixtures
+  slides: /chem322/assets/pdf/lecture_30.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_30.pdf
+  activity_key: /chem322/assets/pdf/activity_30_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_11.pdf
+  qsr_key: /chem322/assets/pdf/qsr_11_key.pdf
+
+- date: 31
+  qsr: 11
+  title: Gas Kinetics
+  slides: /chem322/assets/pdf/lecture_31.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_31.pdf
+  activity_key: /chem322/assets/pdf/activity_31_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_11.pdf
+  qsr_key: /chem322/assets/pdf/qsr_11_key.pdf
+
+- date: 32
+  qsr: 11
+  title: More Gas Kinetics
+  slides: /chem322/assets/pdf/lecture_32.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_32.pdf
+  activity_key: /chem322/assets/pdf/activity_32_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_11.pdf
+  qsr_key: /chem322/assets/pdf/qsr_11_key.pdf
+
+- date: 33
+  qsr: 12
+  title: Reaction Kinetics
+  slides: /chem322/assets/pdf/lecture_33.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_33.pdf
+  activity_key: /chem322/assets/pdf/activity_33_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_12.pdf
+  qsr_key: /chem322/assets/pdf/qsr_12_key.pdf
+
+- date: 34
+  qsr: 12
+  title: Rate Laws, Collision Theory, Arrhenius
+  slides: /chem322/assets/pdf/lecture_34.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_34.pdf
+  activity_key: /chem322/assets/pdf/activity_34_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_12.pdf
+  qsr_key: /chem322/assets/pdf/qsr_12_key.pdf
+
+- date: 35
+  qsr: 12
+  title: Reaction Mechanisms
+  slides: /chem322/assets/pdf/lecture_35.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_35.pdf
+  activity_key: /chem322/assets/pdf/activity_35_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_12.pdf
+  qsr_key: /chem322/assets/pdf/qsr_12_key.pdf
+
+- date: 36
+  qsr: 13
+  title: Detailed Balance
+  slides: /chem322/assets/pdf/lecture_36.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_36.pdf
+  activity_key: /chem322/assets/pdf/activity_36_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_13.pdf
+  qsr_key: /chem322/assets/pdf/qsr_13_key.pdf
+
+- date: 37
+  qsr: 13
+  title: Steady State, Lindemann
+  slides: /chem322/assets/pdf/lecture_37.pdf
+  recording: https://blackboard.hamilton.edu/
+  activity: /chem322/assets/pdf/activity_37.pdf
+  activity_key: /chem322/assets/pdf/activity_37_key.pdf
+  qsr_blank: /chem322/assets/pdf/qsr_13.pdf
+  qsr_key: /chem322/assets/pdf/qsr_13_key.pdf

@@ -1,0 +1,35 @@
+- year: Spring 2026
+  exam1:
+    blank: /chem322/assets/pdf/322_sp26_exam_1.pdf
+    key: /chem322/assets/pdf/322_sp26_exam_1_key.pdf
+    video: https://blackboard.hamilton.edu/
+  exam2:
+    blank: /chem322/assets/pdf/322_sp26_exam_2.pdf
+    key: /chem322/assets/pdf/322_sp26_exam_2_key.pdf
+    video: https://blackboard.hamilton.edu/
+  exam3:
+    blank: /chem322/assets/pdf/322_sp26_exam_3.pdf
+    key: /chem322/assets/pdf/322_sp26_exam_3_key.pdf
+    video: https://blackboard.hamilton.edu/
+  exam4:
+    blank: /chem322/assets/pdf/322_sp26_exam_4.pdf
+    key: /chem322/assets/pdf/322_sp26_exam_4_key.pdf
+    video: https://blackboard.hamilton.edu/
+
+- year: Spring 2025
+  exam1:
+    blank: /chem322/assets/pdf/322_sp25_exam_1.pdf
+    key: /chem322/assets/pdf/322_sp25_exam_1_key.pdf
+    video: https://blackboard.hamilton.edu/
+  exam2:
+    blank: /chem322/assets/pdf/322_sp25_exam_2.pdf
+    key: /chem322/assets/pdf/322_sp25_exam_2_key.pdf
+    video: https://blackboard.hamilton.edu/
+  exam3:
+    blank: /chem322/assets/pdf/322_sp25_exam_3.pdf
+    key: /chem322/assets/pdf/322_sp25_exam_3_key.pdf
+    video: https://blackboard.hamilton.edu/
+  exam4:
+    blank: /chem322/assets/pdf/322_sp25_exam_4.pdf
+    key: /chem322/assets/pdf/322_sp25_exam_4_key.pdf
+    video: https://blackboard.hamilton.edu/

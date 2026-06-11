@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Topic</th>
+      <th>Lecture</th>
+      <th>Activity</th>
+      <th>QSR</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    {% for item in site.data.lectures %}
+
+    <tr>
+      <!-- # -->
+      <td>{{ item.date }}</td>
+
+      <!-- Topic -->
+      <td>{{ item.title }}</td>
+
+      <!-- Lecture -->
+      <td>
+        {% if item.slides %}
+          <a href="{{ item.slides }}">Slides</a><br>
+        {% endif %}
+        {% if item.recording %}
+          <a href="{{ item.recording }}">Recording</a>
+        {% endif %}
+      </td>
+
+      <!-- Activity -->
+      <td>
+        {% if item.activity %}
+          <a href="{{ item.activity }}">Blank</a><br>
+        {% endif %}
+        {% if item.activity_key %}
+          <a href="{{ item.activity_key }}">Key</a>
+        {% endif %}
+      </td>
+
+      <!-- QSR -->
+      <td>
+        {% if item.qsr_blank %}
+          <a href="{{ item.qsr_blank }}">Blank</a><br>
+        {% endif %}
+        {% if item.qsr_key %}
+          <a href="{{ item.qsr_key }}">Key</a>
+        {% endif %}
+      </td>
+    </tr>
+
+    {% endfor %}
+  </tbody>
+</table>
